@@ -5,8 +5,8 @@
   <version>0.1.0</version>
   <description>ROS 2 C++ robot communication and simulated battery health monitoring.</description>
   <maintainer email="zameerroshan735@gmail.com">roshan</maintainer>
-  <license>MIT</license>
-  
+  <license>All Rights Reserved</license>
+
   <buildtool_depend>ament_cmake</buildtool_depend>
 
   <depend>rclcpp</depend>

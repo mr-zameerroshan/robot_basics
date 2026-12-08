@@ -10,10 +10,11 @@ A ROS 2 Jazzy project exploring robot communication, event-driven programming, r
 - Implement state-dependent robot health monitoring.
 - Understand ROS 2 node lifecycle and resource management.
 
-## License
+## Copyright
 
-This project is licensed under the MIT License.
-See the [LICENSE](LICENSE) file for details.
+Copyright (c) 2026 ROZAMY. All rights reserved.
+
+See [COPYRIGHT](COPYRIGHT) for details.
 
 ## System Architecture
 
