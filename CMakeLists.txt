@@ -30,9 +30,17 @@ ament_target_dependencies(robot_publisher rclcpp std_msgs)
 add_executable(robot_subscriber src/subscriber.cpp)
 ament_target_dependencies(robot_subscriber rclcpp std_msgs)
 
+add_executable(health_publisher src/health_publisher.cpp)
+ament_target_dependencies(health_publisher rclcpp std_msgs)
+
+add_executable(health_monitor src/health_monitor.cpp)
+ament_target_dependencies(health_monitor rclcpp std_msgs)
+
 install(TARGETS
               robot_publisher
               robot_subscriber
+              health_publisher
+              health_monitor
               DESTINATION lib/${PROJECT_NAME})
 
 ament_package()

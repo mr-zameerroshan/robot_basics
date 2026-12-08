@@ -19,7 +19,7 @@ public:
     {
         // Declare a configurable threshold with a default of 20 percent.
         // ROS parameter overrides can provide a different threshold at startup.
-        this->declare_parameter<double>("low_battery_threshold", 20.0);
+        this->declare_parameter<double>("low_battery_threshold", 20.0); 
 
         // Subscribe to the battery percentage topic. The queue depth of 10
         // lets ROS retain a limited number of messages if callbacks lag.

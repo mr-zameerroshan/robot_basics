@@ -36,10 +36,10 @@ public:
         // Schedule the callback every second of wall-clock time. Retaining
         // the timer in a member keeps it active for the node's lifetime.
         timer_ = this->create_wall_timer(
-            std::chrono::seconds(1),
+            std::chrono::seconds(1), //timer interval
             // Bind the callback to this object because it is a member
             // function and needs a RobotPublisher instance to run on.
-            std::bind(&RobotPublisher::publish_message, this));
+            std::bind(&RobotPublisher::publish_message, this)); //calls the publish_message after a timer interval is completed
     }
 
 private:
