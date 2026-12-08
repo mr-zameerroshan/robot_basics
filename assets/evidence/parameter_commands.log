@@ -1,0 +1,11 @@
+$ ros2 param set /robot_publisher status_message Robot is navigating
+Set parameter successful
+
+$ ros2 param set /health_monitor low_battery_threshold 100.0
+Set parameter successful
+
+$ ros2 param set /health_monitor low_battery_threshold 10.0
+Set parameter successful
+
+$ ros2 param set /health_monitor low_battery_threshold 100.0
+Set parameter successful

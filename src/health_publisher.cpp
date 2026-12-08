@@ -13,6 +13,8 @@
 // Provides std::make_shared for creating a shared-ownership node instance.
 #include <memory>
 
+#include <functional>
+
 // Enables chrono duration literals such as 1s instead of constructing a duration.
 using namespace std::chrono_literals;
 

@@ -1,0 +1,11 @@
+PASS: Repeated default status messages received
+PASS: Runtime status parameter propagated to subscriber
+PASS: Battery monitor receives normal readings
+PASS: Simulated battery publishes at least three readings
+PASS: Battery starts at 100% and decreases by one percentage point
+PASS: Low-battery warning triggered
+PASS: Three further low-battery publications
+PASS: Duplicate low-battery warnings suppressed during observation
+PASS: Recovery detected after lowering threshold
+PASS: A new low-battery transition warns again
+OVERALL: PASS

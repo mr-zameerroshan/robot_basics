@@ -1,0 +1,9 @@
+[INFO] [1796715390.009274030] [health_monitor]: Robot health monitor started
+[INFO] [1796715391.006614365] [health_monitor]: Battery level normal: 100.0%
+[INFO] [1796715392.005591996] [health_monitor]: Battery level normal: 99.0%
+[INFO] [1796715393.006288200] [health_monitor]: Battery level normal: 98.0%
+[WARN] [1796715394.008113678] [health_monitor]: LOW BATTERY: 97.0% remaining
+[INFO] [1796715398.007220149] [health_monitor]: Battery returned to normal: 93.0%
+[INFO] [1796715399.009880983] [health_monitor]: Battery level normal: 92.0%
+[WARN] [1796715400.007784729] [health_monitor]: LOW BATTERY: 91.0% remaining
+[INFO] [1796715400.042149214] [rclcpp]: signal_handler(SIGINT/SIGTERM)

@@ -1,0 +1,12 @@
+[INFO] [1796715390.004964895] [health_publisher]: Robot health publisher started
+[INFO] [1796715391.006379288] [health_publisher]: Battery: 100.0%
+[INFO] [1796715392.005395941] [health_publisher]: Battery: 99.0%
+[INFO] [1796715393.006150236] [health_publisher]: Battery: 98.0%
+[INFO] [1796715394.008009168] [health_publisher]: Battery: 97.0%
+[INFO] [1796715395.005672063] [health_publisher]: Battery: 96.0%
+[INFO] [1796715396.005808582] [health_publisher]: Battery: 95.0%
+[INFO] [1796715397.007500143] [health_publisher]: Battery: 94.0%
+[INFO] [1796715398.007081798] [health_publisher]: Battery: 93.0%
+[INFO] [1796715399.009700533] [health_publisher]: Battery: 92.0%
+[INFO] [1796715400.007600791] [health_publisher]: Battery: 91.0%
+[INFO] [1796715400.042291062] [rclcpp]: signal_handler(SIGINT/SIGTERM)
